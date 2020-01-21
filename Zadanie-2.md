@@ -32,7 +32,7 @@ portalItem: {
 }
 ```
 
-**6.**Pamiętajcie o dodaniu obsługi waszego nowego przycisku (identycznie jak w zadaniu 1)
+**6.** Pamiętajcie o dodaniu obsługi waszego nowego przycisku (identycznie jak w zadaniu 1)
 
 **7.** Dobrze jak mapa z AGOL będzie uruchamiała się jako pierwsza - wtedy pozostałe mapy "przechwycą" jej współrzędne. 
 Mapę która ma się wyświetlać jako startowa ustawiacie w module MapView:
