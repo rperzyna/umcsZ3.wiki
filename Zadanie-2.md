@@ -1,7 +1,7 @@
 W drugim zadaniu spróbujemy popracować z mapą z Waszego konta na ArcGIS Online (AGOL)
 
 1. Wejdźcie na stronę arcgis.com i zalogujcie się na swoje konta
-2. Wybierzcie zakładkę Mapa/Map i po otworzeniu mapy zapiszcie ją bez wprowadzania zmian (to później)
+2. Wybierzcie zakładkę Mapa/Map i po otworzeniu ustawcie się na punkt, który dotyczy Waszej strony. Następnie zapiszcie mapę
 3. Jak spojrzycie (po zapisaniu w adres strony w przeglądarce) to powinniście mieć podobny adres:
 ```
 https://www.arcgis.com/home/webmap/viewer.html?webmap=21dc0eb358a04c18bf6431c7c6f53175
@@ -14,4 +14,31 @@ esri/WebMap
 ```
 pamiętajcie o "", przecinku i kolejności dodawania modułów
 
-5. Gdy już mamy dodany nowy moduł to musimy dodać naszą mapę z AGOL. 
+5. Gdy już mamy dodany nowy moduł to musimy dodać naszą mapę z AGOL. W tym celu wykorzystamy stworzony w zadaniu 1 przycisk "AGOL"
+
+w przypadku webmapy mieliśmy 
+```
+let map2 = new Map({basemap:"satellite"});
+```
+teraz musimy dodać WebMapę, dlatego musimy stworzyć nowego let'a i używając new dodać moduł który właśnie zaimportowaliśmy
+```
+let map4 = new ....
+```
+i odpowiednio skonfigurować
+
+```
+portalItem: {
+   id:
+}
+```
+
+6. Pamiętajcie o dodaniu obsługi waszego nowego przycisku (identycznie jak w zadaniu 1)
+7. Dobrze jak mapa z AGOL będzie uruchamiała się jako pierwsza - wtedy pozostałe mapy "przechwycą" jej współrzędne. 
+Mapę która ma się wyświetlać jako startowa ustawiacie w module MapView:
+
+```
+ let mapview = new MapView({
+                container: "mapview",
+                map: map4
+            });
+```
