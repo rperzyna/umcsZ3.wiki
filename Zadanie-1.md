@@ -12,7 +12,11 @@ let map1 = new Map({basemap:"satellite"});
 W podobny sposób powinniście dodać do swojego projektu 2 pozostałe mapy, topograficzną i OSM
 * wykorzystując JS powinniście pobrać element przycisku a następnie dodać do niego obsługę wyłapującą kliknięcie użytkownika
 * po wyłapaniu momentu kliknięcia napisać funkcję która będzie podmieniała jedną mapę na drugą
-* spróbujcie najpierw skupić się na złapaniu kliknięcia - możecie np. użyć console.log('klik') jako środka funkcji i dopiero jak to się uda, próbować zmienić mapę.
+* spróbujcie najpierw skupić się na złapaniu kliknięcia - możecie np. użyć 
+```javascript
+console.log('klik')
+```
+ jako środka funkcji i dopiero jak to się uda, próbować zmienić mapę.
 
 **Efekt:**
 Wasza mapa zmienia się po kliknięciu na jeden z trzech przycisków
