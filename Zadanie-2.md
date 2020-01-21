@@ -52,3 +52,5 @@ a następnie dodajcie do swojej mapy notatki - punkty na których zaznaczycie mi
 ![](https://github.com/rperzyna/umcsZ3/blob/master/3.png)
 
 Po zaznaczeniu punktów - zapiszcie mapę i odświeżcie swoją stronę. Punkty powinny pojawić się na Waszej stronie
+
+![](https://github.com/rperzyna/umcsZ3/blob/master/4.PNG)
