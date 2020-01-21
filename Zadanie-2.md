@@ -1,20 +1,20 @@
 W drugim zadaniu spróbujemy popracować z mapą z Waszego konta na ArcGIS Online (AGOL)
 
-1. Wejdźcie na stronę arcgis.com i zalogujcie się na swoje konta
-2. Wybierzcie zakładkę Mapa/Map i po otworzeniu ustawcie się na punkt, który dotyczy Waszej strony. Następnie zapiszcie mapę
-3. Jak spojrzycie (po zapisaniu w adres strony w przeglądarce) to powinniście mieć podobny adres:
+**1.** Wejdźcie na stronę arcgis.com i zalogujcie się na swoje konta
+**2.** Wybierzcie zakładkę Mapa/Map i po otworzeniu ustawcie się na punkt, który dotyczy Waszej strony. Następnie zapiszcie mapę
+**3.** Jak spojrzycie (po zapisaniu w adres strony w przeglądarce) to powinniście mieć podobny adres:
 ```javascript
 https://www.arcgis.com/home/webmap/viewer.html?webmap=21dc0eb358a04c18bf6431c7c6f53175
 ```
 interesuje nas ciąg znaków po webmap=, jest to identyfikator naszej mapy
 
-4. Wracamy do naszego kodu. Po pierwsze musimy dodać nowy moduł z arcgis api for js - podobnie jak robiliśmy to w zeszłym tygodniu z esri/Map i esri/views/MapView. Tym razem musimy dodać moduł, który pomoże nam w obsługiwaniu mapy z AGOL
+**4.** Wracamy do naszego kodu. Po pierwsze musimy dodać nowy moduł z arcgis api for js - podobnie jak robiliśmy to w zeszłym tygodniu z esri/Map i esri/views/MapView. Tym razem musimy dodać moduł, który pomoże nam w obsługiwaniu mapy z AGOL
 ```javascript
 esri/WebMap
 ```
 pamiętajcie o "", przecinku i kolejności dodawania modułów
 
-5. Gdy już mamy dodany nowy moduł to musimy dodać naszą mapę z AGOL. W tym celu wykorzystamy stworzony w zadaniu 1 przycisk "AGOL"
+**5.** Gdy już mamy dodany nowy moduł to musimy dodać naszą mapę z AGOL. W tym celu wykorzystamy stworzony w zadaniu 1 przycisk "AGOL"
 
 w przypadku webmapy mieliśmy 
 ```javascript
@@ -32,8 +32,8 @@ portalItem: {
 }
 ```
 
-6. Pamiętajcie o dodaniu obsługi waszego nowego przycisku (identycznie jak w zadaniu 1)
-7. Dobrze jak mapa z AGOL będzie uruchamiała się jako pierwsza - wtedy pozostałe mapy "przechwycą" jej współrzędne. 
+**6. **Pamiętajcie o dodaniu obsługi waszego nowego przycisku (identycznie jak w zadaniu 1)
+**7.** Dobrze jak mapa z AGOL będzie uruchamiała się jako pierwsza - wtedy pozostałe mapy "przechwycą" jej współrzędne. 
 Mapę która ma się wyświetlać jako startowa ustawiacie w module MapView:
 
 ```javascript
@@ -42,7 +42,7 @@ Mapę która ma się wyświetlać jako startowa ustawiacie w module MapView:
                 map: map4
             });
 ```
-8. Wejdźcie znowu na swoją mapę w AGOL (macie ją zapisaną w zakładce "Zasoby")
+**8.** Wejdźcie znowu na swoją mapę w AGOL (macie ją zapisaną w zakładce "Zasoby")
 
 ![](https://github.com/rperzyna/umcsZ3/blob/master/2.PNG)
 
