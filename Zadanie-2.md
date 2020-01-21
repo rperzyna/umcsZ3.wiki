@@ -43,7 +43,11 @@ Mapę która ma się wyświetlać jako startowa ustawiacie w module MapView:
             });
 ```
 8. Wejdźcie znowu na swoją mapę w AGOL (macie ją zapisaną w zakładce "Zasoby")
+
 ![](https://github.com/rperzyna/umcsZ3/blob/master/2.PNG)
+
 a następnie dodajcie do swojej mapy notatki - punkty na których zaznaczycie miejsca, których dotyczy Wasza strona
+
 ![](https://github.com/rperzyna/umcsZ3/blob/master/3.png)
+
 Po zaznaczeniu punktów - zapiszcie mapę i odświeżcie swoją stronę. Punkty powinny pojawić się na Waszej stronie
