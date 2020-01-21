@@ -1,6 +1,6 @@
 **Do zrobienia:**
 
-1. Dodanie do Waszej mapy 3 przycisków "mapa satelitarna", Mapa topograficzna", "Mapa OSM"
+1. Dodanie do Waszej mapy 4 przycisków "mapa satelitarna", Mapa topograficzna", "Mapa OSM" oraz "AGOL" (ten ostatni tylko dodajemy, użyjemy go w zadaniu2)
 2. Dodanie funkcjonalności do tych przycisków tak aby po kliknięciu na każdy z nich zmieniała się mapa podkładowa
 
 **Podpowiedzi:**
