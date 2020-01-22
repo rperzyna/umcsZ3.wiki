@@ -1,6 +1,7 @@
 W drugim zadaniu spróbujemy popracować z mapą z Waszego konta na ArcGIS Online (AGOL)
 
 **1.** Wejdźcie na stronę arcgis.com i zalogujcie się na swoje konta
+
 **2.** Wybierzcie zakładkę Mapa/Map i po otworzeniu ustawcie się na punkt, który dotyczy Waszej strony. Następnie zapiszcie mapę
 **3.** Jak spojrzycie (po zapisaniu w adres strony w przeglądarce) to powinniście mieć podobny adres:
 ```javascript
